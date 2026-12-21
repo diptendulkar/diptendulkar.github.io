@@ -196,6 +196,19 @@
   --accent-outline: #2a5a4a;
 }
 
+/* Virasat is gold #E8B04B on a green-black #0E1412, the colours of its family-tree icon. The gold
+   sits near SkillZora's and Shubhdin's, so the green ink is what tells the pages apart. */
+
+.app-virasat {
+  --ink: #0e1412;
+  --ink-surface: #18221e;
+  --ink-line: #2b3833;
+  --accent: #e8b04b;
+  --accent-dim: #c9932f;
+  --accent-tint: #2e2614;
+  --accent-outline: #5c4a22;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -481,6 +494,10 @@ code {
 
 .app-name em.mysms {
   color: #4fd1a5;
+}
+
+.app-name em.virasat {
+  color: #e8b04b;
 }
 
 .app-row {
